@@ -1,4 +1,4 @@
-# Packages imported by notebooks/customer_segmentation.ipynb. Tested on Python 3.11.
+# Packages imported by the notebooks in notebooks/. Tested on Python 3.11.
 numpy==1.26.4
 pandas==1.5.3
 scikit-learn==1.9.1
